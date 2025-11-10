@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        /* NOTE */
+        /* .parent.child{} >>> WRONG STYLES */
+        .parent{
+            &.child{}
+        }
+
+        /* .parent .child{}*/
+        .parent{
+            & .child{}
+        }
+
+        /* NESTING CSS STYLES*/
+        .element{
+            background: white;
+            &:hover{
+                background:red;
+            }
+        }
+
+        .parent {
+            background: white;
+            & .child{
+                background: coral;
+                color: white;
+                padding: 1rem;
+                max-width: 300px;
+            }
+        }
+
+        .element1:hover {
+            background-color: white;
+            + .element2{
+                background-color: red;
+            }
+        }
+
+        .element1{
+            background-color: white;
+            &:hover + .element2{
+                background-color: red;
+            }
+        }
+
+        /* +: SIBLING*/
+    </style>
+    <!--EX 1-->
+    <div class="parent">
+        <div class="child">Children Box</div>
+    </div>
+
+    <!--EX 2-->
+    <div class="elment1"></div>
+    <div class="element2"></div>
+</body>
+</html>

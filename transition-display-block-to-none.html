@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        p{
+            margin: 0.5rem 0;
+        }
+
+        .box{
+            opacity: 0;
+            /* allow-discrete: allow the fade works when the checkbox is unchecked */
+            transition: 0.5s allow-discrete;
+            /* transition-behavior: allow-discrete; */
+            display: none;
+
+            max-width: 300px;
+            background-color: black;
+            color: white;
+            padding: 2rem;
+            font-size: 2rem;
+            text-align: center;
+        }
+        input:checked + .box{
+            opacity: 1;
+            display: block;
+        }
+
+        /* The fade effect is not work when the checkbox is checked */
+        /* To fix this issue */
+        /* Starting style allows transition from opacity 0 to 1 once the display becomes block */
+        @starting-style{
+            input:checked + .box{
+                opacity: 0;
+            }
+        }
+    </style>
+    <input type="checkbox">
+    <div class="box">
+        <p>Hide Me!</p>
+        <p>If You Can</p>
+    </div>
+</body>
+</html>

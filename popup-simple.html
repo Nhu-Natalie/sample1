@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        #popup{
+            position: absolute;
+            top: 30px;
+            left:0;
+            margin: 0 auto;
+            background-color: rgb(50, 50, 50);
+            color: white;
+            font-family: poppins;
+            animation: slide 0.25s ease-out
+        }
+
+        @keyframes slide {
+            from{
+                transform: translateY(-100px);
+            }
+        }
+    </style>
+    <button popovertarget="popup">Open popup</button>
+    <div id="popup" popover>This is a popup</div>
+    <button popovertargetaction="hide" popovertarget="popup">Close</button>
+</body>
+</html>

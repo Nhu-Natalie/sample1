@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .popup {
+            position: absolute;
+            top: 0;
+            left: 0;
+            margin: 0 auto;
+            background-color: rgb(50, 50, 50);
+            color: white;
+            font-family: poppins;
+            animation: fade 0.25s ease-out;
+            width: 100%;
+            height: 100vh;
+        }
+
+        .popup-content {
+            width: 70%;
+            height: 70%;
+            margin: auto;
+            background: rgba(255,255,255,0.15);
+            padding: 1rem;
+
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .popup-content .popup-close{
+            position: absolute;
+            right: 10px;
+            top:10px;
+            border:0;
+            border-radius: 0;
+            background-color: transparent;
+            cursor: pointer;
+        }
+
+        .popup-content .popup-close::after{
+           
+            content:url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiPjxwYXRoIGQ9Ik0xMiAxMS4yOTNsMTAuMjkzLTEwLjI5My43MDcuNzA3LTEwLjI5MyAxMC4yOTMgMTAuMjkzIDEwLjI5My0uNzA3LjcwNy0xMC4yOTMtMTAuMjkzLTEwLjI5MyAxMC4yOTMtLjcwNy0uNzA3IDEwLjI5My0xMC4yOTMtMTAuMjkzLTEwLjI5My43MDctLjcwNyAxMC4yOTMgMTAuMjkzeiIvPjwvc3ZnPg==)
+        }
+
+        .popup-content .popup-close:hover::after{
+            content:url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xMiAxMS4yOTNMMjIuMjkzIDFMMjMgMS43MDdMMTIuNzA3IDEyTDIzIDIyLjI5M0wyMi4yOTMgMjNMMTIgMTIuNzA3TDEuNzA3IDIzTDEgMjIuMjkzTDExLjI5MyAxMkwxIDEuNzA3TDEuNzA3IDFMMTIgMTEuMjkzWiIgZmlsbD0id2hpdGUiLz4KPC9zdmc+Cg==)
+        }
+
+        @keyframes fade {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+    <!--POPUP 1-->
+    <button popovertarget="popup1">Open popup</button>
+    <div id="popup1" class="popup" popover>
+        <div class="popup-content">
+            <button popovertargetaction="hide" popovertarget="popup1" class="popup-close"></button>
+            <div class="popup-detail">
+                <h5>Title of popup 1</h5>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Autem excepturi repellendus commodi harum voluptatibus ducimus, a, ipsa corrupti quae cum enim. Perferendis, dolorem. Quam unde accusantium voluptates assumenda in eaque fugiat, dicta accusamus aut eos, fuga, iusto commodi velit autem perspiciatis corrupti veritatis corporis. Ad nemo ullam harum? Distinctio, itaque.</p>
+                
+            </div>
+        </div>
+    </div>
+
+     <!--POPUP 2-->
+    <button popovertarget="popup2">Open popup</button>
+    <div id="popup2" class="popup" popover>
+        <div class="popup-content">
+            <button popovertargetaction="hide" popovertarget="popup2" class="popup-close"></button>
+            <div class="popup-detail">
+                <h5>Title of popup 2</h5>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Autem excepturi repellendus commodi harum voluptatibus ducimus, a, ipsa corrupti quae cum enim. Perferendis, dolorem. Quam unde accusantium voluptates assumenda in eaque fugiat, dicta accusamus aut eos, fuga, iusto commodi velit autem perspiciatis corrupti veritatis corporis. Ad nemo ullam harum? Distinctio, itaque.</p>
+                
+            </div>
+        </div>
+    </div>
+
+     <!--POPUP 3-->
+    <button popovertarget="popup3">Open popup</button>
+    <div id="popup3" class="popup" popover>
+        <div class="popup-content">
+            <button popovertargetaction="hide" popovertarget="popup3" class="popup-close"></button>
+            <div class="popup-detail">
+                <h5>Title of popup 3</h5>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Autem excepturi repellendus commodi harum voluptatibus ducimus, a, ipsa corrupti quae cum enim. Perferendis, dolorem. Quam unde accusantium voluptates assumenda in eaque fugiat, dicta accusamus aut eos, fuga, iusto commodi velit autem perspiciatis corrupti veritatis corporis. Ad nemo ullam harum? Distinctio, itaque.</p>
+                
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+        body {
+            background-color: black;
+            margin: 0;
+            padding: 0;
+        }
+
+        .card {
+            height: auto;
+            max-height: 0;
+            overflow: hidden; /* important property to hide at the beginning */
+            transition: 0.5s;
+            background-color: white;
+            color: #333;
+            /* padding: 1rem; CANNOT set padding here */
+        }
+
+        .card .card-content{
+            padding: 1rem;
+            opacity: 0;
+            transition: opacity 0.3s linear
+        }
+
+        #toggle:checked~.card {
+            max-height: 500px;
+        }
+
+        #toggle:checked~.card .card-content{
+           opacity: 1;
+        }
+
+        .toggle-button {
+            width: fit-content;
+            background-color: turquoise;
+            color: black;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            border: 0;
+        }
+
+        .toggle-wrapper{
+            max-width: 50%;
+            margin: 2rem auto;
+        }
+    </style>
+    <div class="toggle-wrapper">
+        <input id="toggle" type="checkbox" hidden />
+        <label class="label" for="toggle">
+            <div class="toggle-button">Toggle</div>
+        </label>
+        <div class="card">
+            <div class="card-content">
+                 Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repellat sunt similique tempora veritatis
+            laboriosam
+            necessitatibus veniam tenetur inventore dolorum, voluptas, rem alias pariatur dolor sint unde esse
+            exercitationem saepe dignissimos fugit, debitis iure neque nihil delectus ad? Fugit, quaerat? Quis id porro
+            laborum, facilis dolores perferendis unde possimus consequuntur expedita. Quis deleniti in impedit qui
+            dolores!
+            Facere delectus quasi quo exercitationem earum obcaecati praesentium itaque fugit. Hic quaerat libero totam.
+            Officiis, quasi, unde enim modi obcaecati sint quo omnis neque eveniet consequuntur nostrum repellendus
+            corporis
+            quam dignissimos aspernatur deserunt fugiat voluptatum esse libero quos magni. Assumenda excepturi vitae ex?
+            Neque!
+            </div>
+           
+        </div>
+    </div>
+
+
+</body>
+
+</html>
